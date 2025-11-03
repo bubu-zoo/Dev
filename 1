@@ -1,0 +1,34 @@
+git version control
+
+mkdir project
+
+cd project
+
+nano index.html   --- <h1>My Personal Portfolio</h1>
+
+git add index.html
+# --- OR ---
+git add .
+
+git commit -m "Initial commit of main branch"
+
+git checkout -b Projects
+
+nano projects.html --- <h2>My Projects</h2><ul><li>Project 1</li></ul>
+
+git add projects.html
+
+git commit -m "Created basic projects page"
+
+git checkout main
+
+Modify index.html to <h1>My Awesome Portfolio</h1> in main branch
+
+git add index.html
+
+git commit -m "Second Commit on main"
+
+git merge Projects    --- (if there is an error in merging the do this) -  git config --global core.editor "nano"
+
+git log
+
